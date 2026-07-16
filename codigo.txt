@@ -1,0 +1,44 @@
+graph TD
+    %% Estilos Generales
+    classDef principal fill:#2c3e50,stroke:#1a252f,stroke-width:2px,color:#fff;
+    classDef pilares fill:#34495e,stroke:#2c3e50,stroke-width:2px,color:#fff;
+    classDef detalles fill:#ecf0f1,stroke:#bdc3c7,stroke-width:1px,color:#2c3e50;
+    classDef conclusion fill:#27ae60,stroke:#219653,stroke-width:2px,color:#fff;
+
+    %% Nodos
+    Inicio([INTEGRACIÓN DE LA INVESTIGACIÓN: LAB. FARMACÉUTICO])
+    
+    P1[Pilar 1: Estructura Operativa y Áreas]
+    D1_1[• Dirección General<br>• Finanzas y Costos<br>• Producción y GMP<br>• Logística y Cadena de Frío]
+    
+    P2[Pilar 2: Control, Normas y Finanzas]
+    D2_1[• KPIs de Competitividad<br>• Costo de Rotación Anual<br>• Protocolo de Incidencias en 8 Etapas]
+    
+    P3[Pilar 3: Diagnóstico Humano y Clima]
+    D3_1[• Caso BEST: Foco en Dirección<br>• Erradicación de Machismo/Abuso<br>• Eliminación de Amiguismo]
+    
+    Accion{ESTRATEGIA DE MEJORA CONTINUA}
+    
+    C1[CONCLUSIÓN: El bienestar humano y el control de procesos disminuyen costos de rotación y elevan la productividad.]
+
+    %% Conexiones
+    Inicio --> P1
+    Inicio --> P2
+    Inicio --> P3
+    
+    P1 --> D1_1
+    P2 --> D2_1
+    P3 --> D3_1
+    
+    D1_1 --> Accion
+    D2_1 --> Accion
+    D3_1 --> Accion
+    
+    Accion --> C1
+
+    %% Aplicación de Clases
+    class Inicio principal;
+    class P1,P2,P3 pilares;
+    class D1_1,D2_1,D3_1 detalles;
+    class Accion pilares;
+    class C1 conclusion;
